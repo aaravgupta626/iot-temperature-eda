@@ -45,7 +45,7 @@ def main() -> None:
     print(f"wrote {target} ({target.stat().st_size:,} bytes, md5 {digest})")
     if digest != EXPECTED_MD5:
         print(
-            f"ERROR: md5 mismatch — expected {EXPECTED_MD5}. "
+            f"ERROR: md5 mismatch - expected {EXPECTED_MD5}. "
             "The upstream file may have changed; verify before using it.",
             file=sys.stderr,
         )
