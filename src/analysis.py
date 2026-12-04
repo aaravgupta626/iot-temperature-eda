@@ -1,12 +1,12 @@
-"""IoT temperature EDA — reusable analysis pipeline.
+"""IoT temperature EDA - reusable analysis pipeline.
 
 Loads the temperature readings, parses the timestamps, engineers datetime
 features, computes monthly aggregates and heat-index zones, and produces the
 plots used by the notebook. The notebook calls this module so the analysis
 and the notebook can never drift apart.
 
-The one thing this module does differently from the original 2020 run — and
-the reason it exists as a module at all — is the date parsing. The raw
+The one thing this module does differently from the original 2020 run - and
+the reason it exists as a module at all - is the date parsing. The raw
 ``noted_date`` strings are day-first (``DD-MM-YYYY HH:MM``); the original
 notebook called ``pd.to_datetime`` with no format, which in 2020 silently
 parsed them month-first wherever the day was <= 12. That scrambled the month
@@ -62,7 +62,7 @@ def prepare(df: pd.DataFrame) -> pd.DataFrame:
     """Clean the raw frame: drop ID columns, parse dates, add features.
 
     Steps (same as the original notebook, with the date parse fixed):
-    1. Drop ``id`` and ``room_id/id`` — unique per reading, no analytic value;
+    1. Drop ``id`` and ``room_id/id`` - unique per reading, no analytic value;
        ``room_id/id`` is a constant ("Room Admin").
     2. Parse ``noted_date`` with the explicit day-first format.
     3. Sort chronologically.
@@ -99,9 +99,9 @@ def monthly_medians(df: pd.DataFrame) -> pd.DataFrame:
 def extreme_days(df: pd.DataFrame) -> pd.DataFrame:
     """Hottest and coldest calendar day of each month, with the temperature.
 
-    Unlike the original notebook — which reported ``groupby.max()["Day"]``,
+    Unlike the original notebook - which reported ``groupby.max()["Day"]``,
     i.e. the largest day-*number* in the month, paired with the month's max
-    temperature regardless of which day it fell on — this returns the actual
+    temperature regardless of which day it fell on - this returns the actual
     date on which the extreme temperature was recorded.
     """
     rows = []
