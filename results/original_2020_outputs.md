@@ -1,7 +1,7 @@
-# Original run — saved outputs (2020/2021)
+# Original run - saved outputs (2020/2021)
 
 These are the outputs saved in the original notebook (`167`, run in 2020–2021),
-transcribed verbatim from the notebook file by script — no hand copying.
+transcribed verbatim from the notebook file by script - no hand copying.
 They are the record of what the original analysis reported, **including the
 results that the date-parsing bug corrupted** (see README.md). They are kept
 here so the correction can be checked against the original, not hidden.
@@ -9,7 +9,7 @@ here so the correction can be checked against the original, not hidden.
 ## Dataset shape and completeness
 
 ```
-Cell 11 — `df.tail()` (last rows of the raw file, unsorted):
+Cell 11 - `df.tail()` (last rows of the raw file, unsorted):
                                         id  room_id/id  ... temp  out/in
 97601   __export__.temp_log_91076_7fbd08ca  Room Admin  ...   31      In
 97602  __export__.temp_log_147733_62c03f31  Room Admin  ...   31      In
@@ -18,14 +18,14 @@ Cell 11 — `df.tail()` (last rows of the raw file, unsorted):
 97605  __export__.temp_log_133741_32958703  Room Admin  ...   31      In
 
 [5 rows x 5 columns]
-Cell 14 — missing values (all zero):
+Cell 14 - missing values (all zero):
 id            0
 room_id/id    0
 noted_date    0
 temp          0
 out/in        0
 dtype: int64
-Cell 18 — after dropping the ID columns: [97,606 rows x 3 columns]
+Cell 18 - after dropping the ID columns: [97,606 rows x 3 columns]
 First rows (raw order): 08-12-2018 09:30, 29 °C, In; last rows: 28-07-2018 07:06, 31 °C, In
 ```
 
@@ -62,7 +62,7 @@ Out    1      39.427131  3.585772  34  48
        11     34.280652  5.409933  26  49
        12     30.327899  4.519029  26  49```
 
-## Hottest day per month (cell 48) — as originally computed
+## Hottest day per month (cell 48) - as originally computed
 
 ```
 Month: 1 , Hottest Day: 12 , Temperature: 48 
@@ -91,7 +91,7 @@ Month: 12 , Hottest Day: 10 , Temperature: 49
 
 ```
 
-## Coldest day per month (cell 51) — as originally computed
+## Coldest day per month (cell 51) - as originally computed
 
 ```
 Month: 1 , Coldest Day: 11 , Temperature: 29 
