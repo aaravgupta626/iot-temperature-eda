@@ -1,0 +1,10 @@
+# Runtime dependencies (verified with Python 3.12, 2026-12-04)
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Only needed to re-execute the notebook (not for src/analysis.py):
+# nbformat==5.11.1
+# nbconvert==7.17.2
+# ipykernel==7.4.0
